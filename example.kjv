@@ -1,4 +1,4 @@
-ministry addeth(a, b)
+works addeth(a, b)
 let it be written
     proclaim "The sum is: " + a + b
 amen
@@ -7,4 +7,5 @@ proclaim "Enter first number:"
 heareth first
 proclaim "Enter second number:"
 heareth second
+
 addeth(first, second)

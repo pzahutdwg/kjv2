@@ -40,7 +40,7 @@ Got it — you want keywords that fit the **King James Bible** style for your `.
 
 * **var / let** → `declareth`
 * **const** → `eternal`
-* **function** → `ministry`
+* **function** → `works`
 * **class** → `order`
 * **new** → `beget`
 * **import** → `bring forth`
